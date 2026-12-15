@@ -1,0 +1,43 @@
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_0"
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.GameplayStatics'",MemberName="GetActorOfClass")
+   NodePosX=0
+   NodePosY=0
+   NodeGuid=BBDA17DBA16D416B9BF42269411EB700
+   CustomProperties Pin (PinId=A0EB318C755B48FDBE4DA94F67A61AD3,PinName="execute",PinType.PinCategory="exec",)
+   CustomProperties Pin (PinId=F90001D713E5425FA0315378D2A2EB49,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_1 6B026F7AB2184211ABA5B60FE058FF28,),)
+   CustomProperties Pin (PinId=FACADC048A244983A3B5CAEAB3B9BF4C,PinName="WorldContextObject",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",LinkedTo=(K2Node_Self_0 98E282A836B241BABB005F8B3CC023B7,),)
+   CustomProperties Pin (PinId=6DC35371683043D5A968323B861BD885,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/Game/Mods/ResearchQueue/BP_MapLoad.BP_MapLoad_C'",LinkedTo=(K2Node_CallFunction_1 1A29DED696254E32A1871215D586D6B4,),)
+   CustomProperties Pin (PinId=24E4A00AAF3F46AF8330A3FE226D3E31,PinName="ActorClass",PinType.PinCategory="class",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.Actor'",DefaultObject="/Game/Mods/ResearchQueue/BP_MapLoad.BP_MapLoad_C",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_Self Name="K2Node_Self_0"
+   NodePosX=-150
+   NodePosY=150
+   NodeGuid=039621B01338497F88FCE2F32C021FCD
+   CustomProperties Pin (PinId=98E282A836B241BABB005F8B3CC023B7,PinName="self",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="self",LinkedTo=(K2Node_CallFunction_0 FACADC048A244983A3B5CAEAB3B9BF4C,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_0"
+   VariableReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.DragDropOperation'",MemberName="Payload")
+   SelfContextInfo=NotSelfContext
+   NodePosX=150
+   NodePosY=250
+   NodeGuid=FCA1409645654940A7A037B4C360057F
+   CustomProperties Pin (PinId=295B4C4BF6C84594ACCC6001CA680E40,PinName="Payload",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",LinkedTo=(K2Node_CallFunction_1 F13D623547234177AE2316741A90068B,),)
+   CustomProperties Pin (PinId=A196504CE4C242C9BB3E0ABD34C90830,PinName="self",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.DragDropOperation'",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_1"
+   FunctionReference=(MemberParent="/Script/Engine.BlueprintGeneratedClass'/Game/Mods/ResearchQueue/BP_MapLoad.BP_MapLoad_C'",MemberName="MoveRow")
+   NodePosX=400
+   NodePosY=0
+   NodeGuid=0132A71F296B496FB2ECEB2BE933FB2F
+   CustomProperties Pin (PinId=6B026F7AB2184211ABA5B60FE058FF28,PinName="execute",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_0 F90001D713E5425FA0315378D2A2EB49,),)
+   CustomProperties Pin (PinId=10729DE0FB1946B596EC1E807D17C730,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",)
+   CustomProperties Pin (PinId=1A29DED696254E32A1871215D586D6B4,PinName="self",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/Game/Mods/ResearchQueue/BP_MapLoad.BP_MapLoad_C'",LinkedTo=(K2Node_CallFunction_0 6DC35371683043D5A968323B861BD885,),)
+   CustomProperties Pin (PinId=F13D623547234177AE2316741A90068B,PinName="From",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",LinkedTo=(K2Node_VariableGet_0 295B4C4BF6C84594ACCC6001CA680E40,),)
+   CustomProperties Pin (PinId=A419BF0038364E079E92631382061E95,PinName="To",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",LinkedTo=(K2Node_Self_1 BE1EC6D5E8514851AD2A4A5C7A1877E5,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_Self Name="K2Node_Self_1"
+   NodePosX=250
+   NodePosY=350
+   NodeGuid=B4B9D4321F4843A6992B4D54E1165921
+   CustomProperties Pin (PinId=BE1EC6D5E8514851AD2A4A5C7A1877E5,PinName="self",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="self",LinkedTo=(K2Node_CallFunction_1 A419BF0038364E079E92631382061E95,),)
+End Object

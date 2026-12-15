@@ -1,0 +1,18 @@
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_0"
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.WidgetBlueprintLibrary'",MemberName="DetectDragIfPressed")
+   NodePosX=300
+   NodePosY=0
+   NodeGuid=5D56271E06B4473F858CB906A2DC66D5
+   CustomProperties Pin (PinId=201B394196B34872A0C8BDF7B09C5332,PinName="execute",PinType.PinCategory="exec",)
+   CustomProperties Pin (PinId=8CDACA2B6DA940D59660036517FEF573,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",)
+   CustomProperties Pin (PinId=91FA4B3A769A4A37BF34C312D75A0CBB,PinName="PointerEvent",PinType.PinCategory="struct",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/SlateCore.PointerEvent'",PinType.bIsReference=True,)
+   CustomProperties Pin (PinId=3E682AC565044BD19AB326CA0BC5A6CB,PinName="WidgetDetectingDrag",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.Widget'",LinkedTo=(K2Node_Self_0 60A953385CFE42F28DA68230492EA9E6,),)
+   CustomProperties Pin (PinId=7570E9D4921A4FB88D0C9251FC373790,PinName="DragKey",PinType.PinCategory="struct",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/InputCore.Key'",DefaultValue="(KeyName="LeftMouseButton")",)
+   CustomProperties Pin (PinId=D771F0A2521F4B8EB187D88C1DFB4665,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="struct",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/UMG.EventReply'",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_Self Name="K2Node_Self_0"
+   NodePosX=100
+   NodePosY=150
+   NodeGuid=BA0E7FB7A65A4F14A168206D14A36EDC
+   CustomProperties Pin (PinId=60A953385CFE42F28DA68230492EA9E6,PinName="self",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="self",LinkedTo=(K2Node_CallFunction_0 3E682AC565044BD19AB326CA0BC5A6CB,),)
+End Object

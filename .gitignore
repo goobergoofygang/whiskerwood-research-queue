@@ -1,0 +1,12 @@
+# built mod files go in Releases, not the repo
+*.pak
+*.zip
+# uploader scratch
+workshop/content/
+workshop/workshop_item.json
+# Unreal / Python clutter
+Saved/
+Intermediate/
+DerivedDataCache/
+__pycache__/
+*.pyc

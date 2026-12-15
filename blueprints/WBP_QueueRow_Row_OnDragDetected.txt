@@ -1,0 +1,61 @@
+Begin Object Class=/Script/UMGEditor.K2Node_CreateWidget Name="K2Node_CreateWidget_0"
+   NodePosX=0
+   NodePosY=0
+   NodeGuid=F4527D325D3B4B60B23FE9E01FCF6EFB
+   CustomProperties Pin (PinId=09407E32E3E34728A3CD9F672D4F5239,PinName="execute",PinType.PinCategory="exec",)
+   CustomProperties Pin (PinId=CEA96EB220A244DFA2206A5A47EBEC1A,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_0 8DF38011600E4018B9C9CB4A1331395F,),)
+   CustomProperties Pin (PinId=891C2681EB7E42188DAEBEDFDC215794,PinName="Class",PinType.PinCategory="class",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",DefaultObject="/Game/Mods/ResearchQueue/WBP_QueueRow.WBP_QueueRow_C",)
+   CustomProperties Pin (PinId=7AB783BB5AE940A8BC7C7AA9B2244A95,PinName="OwningPlayer",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.PlayerController'",)
+   CustomProperties Pin (PinId=9DB5F789FC6043BA91128C336B22F672,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/UMG.WidgetBlueprintGeneratedClass'/Game/Mods/ResearchQueue/WBP_QueueRow.WBP_QueueRow_C'",LinkedTo=(K2Node_VariableGet_0 054DB9AEF101432388C8D630E9055792,K2Node_CreateDragDropOperation_0 76D7FA45CBC549E8BE80B39D55A062C5,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_0"
+   VariableReference=(MemberParent="/Script/UMG.WidgetBlueprintGeneratedClass'/Game/Mods/ResearchQueue/WBP_QueueRow.WBP_QueueRow_C'",MemberName="NameText")
+   SelfContextInfo=NotSelfContext
+   NodePosX=250
+   NodePosY=200
+   NodeGuid=D76A356F81EE4D6792D97C375C8CE212
+   CustomProperties Pin (PinId=3257D141E32843C48447735809F8E2ED,PinName="NameText",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.TextBlock'",LinkedTo=(K2Node_CallFunction_0 793DBA7DD6554D1EA48E37351BD39BEC,),)
+   CustomProperties Pin (PinId=054DB9AEF101432388C8D630E9055792,PinName="self",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/UMG.WidgetBlueprintGeneratedClass'/Game/Mods/ResearchQueue/WBP_QueueRow.WBP_QueueRow_C'",LinkedTo=(K2Node_CreateWidget_0 9DB5F789FC6043BA91128C336B22F672,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_0"
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.TextBlock'",MemberName="SetText")
+   NodePosX=400
+   NodePosY=0
+   NodeGuid=2D6972241ABE447E8D0C0E256E7A0395
+   CustomProperties Pin (PinId=8DF38011600E4018B9C9CB4A1331395F,PinName="execute",PinType.PinCategory="exec",LinkedTo=(K2Node_CreateWidget_0 CEA96EB220A244DFA2206A5A47EBEC1A,),)
+   CustomProperties Pin (PinId=450FCB1CC612429CB3DB9DF602FDD6FE,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",LinkedTo=(K2Node_CreateDragDropOperation_0 4A28B06921BE4471B63B2C6990BBA906,),)
+   CustomProperties Pin (PinId=2A70D2C49EDA4375AA274A0F9F1151D6,PinName="InText",PinType.PinCategory="text",LinkedTo=(K2Node_CallFunction_1 6A7FF3E4F072405ABB9C0BCB5BE7368F,),)
+   CustomProperties Pin (PinId=793DBA7DD6554D1EA48E37351BD39BEC,PinName="self",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.TextBlock'",LinkedTo=(K2Node_VariableGet_0 3257D141E32843C48447735809F8E2ED,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_1"
+   VariableReference=(MemberName="NameText",bSelfContext=True)
+   NodePosX=150
+   NodePosY=350
+   NodeGuid=75FBB897CE7041079E577F80E3E730A3
+   CustomProperties Pin (PinId=81A7200506DF4940A0CE933A953F0C26,PinName="NameText",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.TextBlock'",LinkedTo=(K2Node_CallFunction_1 6F79BB66003D470DB6ECCBDA2CDAB46D,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_1"
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.TextBlock'",MemberName="GetText")
+   NodePosX=300
+   NodePosY=350
+   NodeGuid=15EC7458E3CF4EF397ED11E2482FDF49
+   CustomProperties Pin (PinId=6A7FF3E4F072405ABB9C0BCB5BE7368F,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="text",LinkedTo=(K2Node_CallFunction_0 2A70D2C49EDA4375AA274A0F9F1151D6,),)
+   CustomProperties Pin (PinId=6F79BB66003D470DB6ECCBDA2CDAB46D,PinName="self",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.TextBlock'",LinkedTo=(K2Node_VariableGet_1 81A7200506DF4940A0CE933A953F0C26,),)
+End Object
+Begin Object Class=/Script/UMGEditor.K2Node_CreateDragDropOperation Name="K2Node_CreateDragDropOperation_0"
+   NodePosX=700
+   NodePosY=0
+   NodeGuid=AD3D60F6BDB747B7A8FB6DB2DC821B3A
+   CustomProperties Pin (PinId=4A28B06921BE4471B63B2C6990BBA906,PinName="execute",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_0 450FCB1CC612429CB3DB9DF602FDD6FE,),)
+   CustomProperties Pin (PinId=86C991F2061042DA863A41A0F17639A6,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",)
+   CustomProperties Pin (PinId=1BD110C3CCFE4075B986A0B35A6F4C22,PinName="Class",PinType.PinCategory="class",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.DragDropOperation'",DefaultObject="/Script/UMG.DragDropOperation",)
+   CustomProperties Pin (PinId=60DFD59B00B547C39FD41D4968B2C464,PinName="Payload",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",LinkedTo=(K2Node_Self_0 F6C04F6E68504048B0DC8CDC8FEB7BA5,),)
+   CustomProperties Pin (PinId=76D7FA45CBC549E8BE80B39D55A062C5,PinName="DefaultDragVisual",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.Widget'",LinkedTo=(K2Node_CreateWidget_0 9DB5F789FC6043BA91128C336B22F672,),)
+   CustomProperties Pin (PinId=5517180BDDA24E1B9B509117EF13DC86,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.DragDropOperation'",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_Self Name="K2Node_Self_0"
+   NodePosX=550
+   NodePosY=200
+   NodeGuid=094D48ED5BE3422F868E032EA9533241
+   CustomProperties Pin (PinId=F6C04F6E68504048B0DC8CDC8FEB7BA5,PinName="self",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="self",LinkedTo=(K2Node_CreateDragDropOperation_0 60DFD59B00B547C39FD41D4968B2C464,),)
+End Object
