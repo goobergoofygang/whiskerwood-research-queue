@@ -1,0 +1,21 @@
+[b]Line up your research and let the Research Lab work through it on its own.[/b]
+
+When the current research finishes, the next tech in your queue starts automatically, so the lab never sits idle while you're busy elsewhere.
+
+[h2]Features[/h2]
+[list]
+[*]A Research Queue panel on the Research Lab screen, styled to match the game's own UI
+[*]Press [b]+[/b] to pick from a list of techs you can research right now (prerequisites and tier already met)
+[*]Reorder by dragging rows, or with the up and down arrows
+[*]Remove an entry with the trash button
+[*]Entry #1 is always the active research: move something to the top and the lab switches to it (the game keeps progress on the old one)
+[*]The queue is saved with your save game
+[*]Only shows while the Research Lab screen is open
+[/list]
+
+[h2]Install[/h2]
+Subscribe, or put [b]ResearchQueue.pak[/b] and [b]ResearchQueue.uplugin[/b] in [b]%localappdata%\Whiskerwood\Saved\mods\ResearchQueue\[/b]
+
+Source: [url=https://github.com/goobergoofygang/whiskerwood-research-queue]GitHub[/url]
+
+Created using the [url=https://github.com/Whiskerwood-Modding/Whiskerwood-Project]Whiskerwood modkit[/url].
