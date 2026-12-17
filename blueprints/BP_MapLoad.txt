@@ -247,7 +247,7 @@ Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallF
    NodePosX=4100
    NodePosY=650
    NodeGuid=976AA6D7D4EC444890E486855F014E84
-   CustomProperties Pin (PinId=03192D61F1E9422C9278DBCA34BC0A25,PinName="A",PinType.PinCategory="string",DefaultValue="[ResearchQueue] ready, queue=",)
+   CustomProperties Pin (PinId=03192D61F1E9422C9278DBCA34BC0A25,PinName="A",PinType.PinCategory="string",DefaultValue="[ResearchQueue] v1.0 ready, queue=",)
    CustomProperties Pin (PinId=744266850AE7440AB87B64AA92073455,PinName="B",PinType.PinCategory="string",DefaultValue="",)
    CustomProperties Pin (PinId=51289699216F40C99E1BA615FE39DB73,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="string",LinkedTo=(K2Node_CallFunction_9 AAFC99F5230F4BDCBFD5F9678E7A1E6E,),)
 End Object
@@ -2331,8 +2331,8 @@ Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallF
    NodePosX=2400
    NodePosY=3200
    NodeGuid=884AF0DC3B36472D892F1C856B2051D3
-   CustomProperties Pin (PinId=B7D00ACF759F47228CC49267B00B5E2C,PinName="A",PinType.PinCategory="string",DefaultValue="Research queue: empty",)
-   CustomProperties Pin (PinId=FF7465EC3E7D4D179553122AAAD420AA,PinName="B",PinType.PinCategory="string",DefaultValue="Research queue",)
+   CustomProperties Pin (PinId=B7D00ACF759F47228CC49267B00B5E2C,PinName="A",PinType.PinCategory="string",DefaultValue="Research queue v1.0: empty",)
+   CustomProperties Pin (PinId=FF7465EC3E7D4D179553122AAAD420AA,PinName="B",PinType.PinCategory="string",DefaultValue="Research queue v1.0",)
    CustomProperties Pin (PinId=6DFB73449E7A4CD2ACFF5B64F4E7B113,PinName="bPickA",PinType.PinCategory="bool",LinkedTo=(K2Node_CallFunction_108 E12853013D3842BABB92039002B255A0,),)
    CustomProperties Pin (PinId=18A4BE6810EB42ABA4006BD71E107807,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="string",LinkedTo=(K2Node_CallFunction_111 7A70E9F0661543D7B7653CDF21D96116,),)
 End Object
