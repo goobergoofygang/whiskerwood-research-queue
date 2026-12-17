@@ -325,7 +325,7 @@ L(g.make_array(STR, [], 2850, 450)['Array'], ok0['OptKeys'])
 on_pick = custom_event('OnPick', 0, 5000)
 on_tog = custom_event('OnTogglePick', 0, 4700)
 b_tog = arco_clicked(3500, 300)
-l_ready = log(concat(['[ResearchQueue] ready, queue=', queue_str(3900, 650)], 4100, 650), 4000, 300)
+l_ready = log(concat(['[ResearchQueue] v1.0 ready, queue=', queue_str(3900, 650)], 4100, 650), 4000, 300)
 hide0 = g.member_call('/Script/UMG.Widget', 'SetVisibility', 2350, 150, inputs=[('InVisibility', VIS, 'Collapsed')])
 L(panel(2200, 100), hide0['self'])
 ot0 = setv('OnTree', BOOL, 2450, 150, 'false')
@@ -529,7 +529,7 @@ for i, (btn, ev) in enumerate([('UpBtn', on_up), ('DownBtn', on_dn), ('DelBtn', 
 rvis = g.member_call('/Script/UMG.Widget', 'SetVisibility', 4150, 3250, inputs=[('InVisibility', VIS, 'Visible')])
 L(row, rvis['self'])   # rows must be hit-testable to start a drag
 chain(cw_r, rtxt, rvis, addc, rl_add, *binds)
-empty = pure(KML, 'SelectString', 2400, 3200, [('A', STR, 'Research queue: empty'), ('B', STR, 'Research queue'),
+empty = pure(KML, 'SelectString', 2400, 3200, [('A', STR, 'Research queue v1.0: empty'), ('B', STR, 'Research queue v1.0'),
             ('bPickA', BOOL, pure(KML, 'EqualEqual_IntInt', 2300, 3250, [('A', INT, arr('Array_Length', 2150, 3250, [('TargetArray', by_ref(STRS), var('Queue', STRS, 2000, 3250))], INT)['ReturnValue']), ('B', INT, '0')], BOOL))], STR)
 settext = g.member_call(TEXTBLOCK, 'SetText', 3400, 3150, inputs=[('InText', TEXT)])
 L(panel_part('QueueText', TEXTBLOCK, 3200, 3050), settext['self'])
